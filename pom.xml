@@ -52,7 +52,7 @@
   </dependencies>
 
   <build>
-    <finalName>ANimal shop</finalName>
+    <finalName>Nexus-shop</finalName>
     <pluginManagement>
       <plugins>  
         <plugin>
