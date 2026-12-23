@@ -52,7 +52,7 @@
   </dependencies>
 
   <build>
-    <finalName>petshop</finalName>
+    <finalName>ANimal shop</finalName>
     <pluginManagement>
       <plugins>  
         <plugin>
